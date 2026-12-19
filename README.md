@@ -6,10 +6,8 @@
 
 ## 🐟 About
 
-**やきじゃけ** — ネットの放浪者
-
-- **Yakijake_852** … Dev
-- **鮭下（Sakeshita）** … Works
+**やきじゃけ**
+aka `Yakijake_852` (Dev) / `鮭下（Sakeshita）` (Works)
 
 ## 🧰 Tools
 
