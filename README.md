@@ -7,7 +7,7 @@
 ## 🐟 About
 
 **やきじゃけ**
-aka `Yakijake_852` (Dev) / `鮭下（Sakeshita）` (Works)
+aka `Yakijake_852` (Developer) / `鮭下（Sakeshita）` (Creator)
 
 ## 🧰 Tools
 
