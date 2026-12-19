@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fa8072,100:ffb38a&height=180&section=header&text=%E3%82%84%E3%81%8D%E3%81%98%E3%82%83%E3%81%91&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="やきじゃけ" width="100%" />
 
-<a href="https://github.com/Yakijake852">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=20&pause=1200&color=FA8072&center=true&vCenter=true&width=520&lines=2DMV+Creator+%2F+Designer;After+Effects+Plugin+Developer;Wandering+the+Internet+%F0%9F%90%9F" alt="Typing SVG" />
-</a>
-
 </div>
 
 ## 🐟 About
